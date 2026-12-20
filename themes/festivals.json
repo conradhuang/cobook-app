@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-16",
+  "festivals": [
+    {
+      "id": "FESTIVAL_CHRISTMAS",
+      "shortTitle": "聖誕限定",
+      "displayTitle": "聖誕節・冬夜松柏雪",
+      "badgeName": "聖誕限定",
+      "poeticSubtitle": "松針冬青與暖金鈴鐺，飄雪伴你記錄歲末心意",
+      "greetingBanner": "聖誕快樂！期間限定的松柏飄雪主題已送達",
+      "dateRangeLabel": "12/24 – 12/25 限定",
+      "particleStyle": "SNOWFLAKE",
+      "particleColors": ["#FFFFFF", "#D8F0E5", "#E55353", "#F0C35A"],
+      "emblemUrl": "https://conradhuang.github.io/cobook-app/themes/assets/festival_christmas.webp",
+      "emblemSha256": "dbe6e7be9477bd87b3d710358ebd7f2ef9c892820e7c2471bd2621164d19a7c4",
+      "recurringWindows": [
+        { "startMonth": 12, "startDay": 24, "endMonth": 12, "endDay": 25 }
+      ],
+      "exactWindows": [],
+      "light": {
+        "primary": "#1B5E3A",
+        "primaryLight": "#DCF0E4",
+        "secondary": "#B8293D",
+        "background": "#F4F7F3",
+        "softBorder": "#CFE0D5",
+        "heroCardBg": "#164C30",
+        "subtleSurface": "#EBF2EC",
+        "onPrimaryContainer": "#0E3621"
+      },
+      "dark": {
+        "primary": "#5FD195",
+        "primaryLight": "#173828",
+        "secondary": "#F07082",
+        "background": "#0E1713",
+        "cardSurface": "#16241E",
+        "softBorder": "#294237",
+        "heroCardBg": "#15472D",
+        "subtleSurface": "#1C2E26",
+        "onPrimaryContainer": "#D2F7E3"
+      }
+    },
+    {
+      "id": "FESTIVAL_NEW_YEAR",
+      "shortTitle": "元旦跨年",
+      "displayTitle": "元旦・璀璨香檳煙火",
+      "badgeName": "元旦限定",
+      "poeticSubtitle": "午夜星火與香檳暖金，迎接嶄新年度的第一筆帳",
+      "greetingBanner": "新年快樂！元旦限定煙火主題已為你點亮",
+      "dateRangeLabel": "12/31 – 01/02 限定",
+      "particleStyle": "CONFETTI_STAR",
+      "particleColors": ["#F2C94C", "#FFE48F", "#8CA8E8", "#F4A261"],
+      "emblemUrl": "https://conradhuang.github.io/cobook-app/themes/assets/festival_new_year.webp",
+      "emblemSha256": "c4b91b4b4073f3f1d27440cf054cfadfb23618d7620f849b3a3d0a747c39f81f",
+      "recurringWindows": [
+        { "startMonth": 12, "startDay": 31, "endMonth": 1, "endDay": 2 }
+      ],
+      "exactWindows": [],
+      "light": {
+        "primary": "#263D73",
+        "primaryLight": "#E1E9FA",
+        "secondary": "#C8942A",
+        "background": "#F5F3EC",
+        "softBorder": "#DED8C8",
+        "heroCardBg": "#1E305C",
+        "subtleSurface": "#EDE9DC",
+        "onPrimaryContainer": "#132145"
+      },
+      "dark": {
+        "primary": "#F2CA66",
+        "primaryLight": "#252E47",
+        "secondary": "#8EB0F2",
+        "background": "#101421",
+        "cardSurface": "#192033",
+        "softBorder": "#2F3A59",
+        "heroCardBg": "#21325E",
+        "subtleSurface": "#202840",
+        "onPrimaryContainer": "#FFF0C2"
+      }
+    },
+    {
+      "id": "FESTIVAL_LUNAR_NEW_YEAR",
+      "shortTitle": "農曆新年",
+      "displayTitle": "新春・紅燈金元寶",
+      "badgeName": "新春限定",
+      "poeticSubtitle": "喜氣朱紅綴暖金，除夕到初四招財納福好手氣",
+      "greetingBanner": "恭喜發財！除夕至初四限定新春招財主題已上架",
+      "dateRangeLabel": "除夕 – 初四限定",
+      "particleStyle": "RED_ENVELOPE",
+      "particleColors": ["#D93025", "#F4C244", "#FF8FA3", "#F7D97E"],
+      "emblemUrl": "https://conradhuang.github.io/cobook-app/themes/assets/festival_lunar_new_year.webp",
+      "emblemSha256": "21a67f7b814f934ac9f64e0b6ee5878414b9b6932ed63d0c98aae85d00d1c407",
+      "recurringWindows": [],
+      "exactWindows": [
+        { "start": "2027-02-05", "end": "2027-02-09" },
+        { "start": "2028-01-25", "end": "2028-01-29" },
+        { "start": "2029-02-12", "end": "2029-02-16" },
+        { "start": "2030-02-02", "end": "2030-02-06" }
+      ],
+      "light": {
+        "primary": "#B82222",
+        "primaryLight": "#FDE0DF",
+        "secondary": "#D49B2A",
+        "background": "#FCF1EC",
+        "softBorder": "#F0CFC6",
+        "heroCardBg": "#9E1B1B",
+        "subtleSurface": "#F9E5DE",
+        "onPrimaryContainer": "#610F0F"
+      },
+      "dark": {
+        "primary": "#F77E74",
+        "primaryLight": "#4A1B1B",
+        "secondary": "#F5C656",
+        "background": "#1D1110",
+        "cardSurface": "#2B1918",
+        "softBorder": "#4F2D2B",
+        "heroCardBg": "#8A1919",
+        "subtleSurface": "#361F1E",
+        "onPrimaryContainer": "#FFDAD6"
+      }
+    },
+    {
+      "id": "FESTIVAL_LANTERN",
+      "shortTitle": "元宵天燈",
+      "displayTitle": "元宵・平溪暖天燈",
+      "badgeName": "元宵限定",
+      "poeticSubtitle": "萬盞暖橘天燈緩緩升空，祈願整年平安順心",
+      "greetingBanner": "元宵佳節愉快！限定天燈主題限時點亮中",
+      "dateRangeLabel": "正月十四 – 十五限定",
+      "particleStyle": "SKY_LANTERN",
+      "particleColors": ["#F28B30", "#FFC45C", "#E8652B", "#FFE099"],
+      "emblemUrl": "https://conradhuang.github.io/cobook-app/themes/assets/festival_lantern.webp",
+      "emblemSha256": "138f5f243a99f27d839754e9b84e2247dcc45f883ef5d5da2ac96b65b4259b56",
+      "recurringWindows": [],
+      "exactWindows": [
+        { "start": "2027-02-19", "end": "2027-02-20" },
+        { "start": "2028-02-08", "end": "2028-02-09" },
+        { "start": "2029-02-26", "end": "2029-02-27" },
+        { "start": "2030-02-16", "end": "2030-02-17" }
+      ],
+      "light": {
+        "primary": "#C2591C",
+        "primaryLight": "#FCE5D2",
+        "secondary": "#E08B2C",
+        "background": "#FBF3E9",
+        "softBorder": "#EED8C2",
+        "heroCardBg": "#30385C",
+        "subtleSurface": "#F7E9D8",
+        "onPrimaryContainer": "#612807"
+      },
+      "dark": {
+        "primary": "#FFA559",
+        "primaryLight": "#452916",
+        "secondary": "#FFD07A",
+        "background": "#151624",
+        "cardSurface": "#1F2136",
+        "softBorder": "#383B5E",
+        "heroCardBg": "#2B3254",
+        "subtleSurface": "#272942",
+        "onPrimaryContainer": "#FFE4C9"
+      }
+    },
+    {
+      "id": "FESTIVAL_DRAGON_BOAT",
+      "shortTitle": "端午艾香",
+      "displayTitle": "端午・竹葉青艾香",
+      "badgeName": "端午限定",
+      "poeticSubtitle": "清雅竹葉翠綠與艾草香包，仲夏避邪又舒心",
+      "greetingBanner": "端午安康！期間限定的竹葉青艾主題已登場",
+      "dateRangeLabel": "五月初四 – 初五限定",
+      "particleStyle": "BAMBOO_LEAF",
+      "particleColors": ["#2A8C64", "#61B88E", "#A4D9B5", "#D99638"],
+      "emblemUrl": "https://conradhuang.github.io/cobook-app/themes/assets/festival_dragon_boat.webp",
+      "emblemSha256": "588daae697eb87634be06eb2ea6b4c0a56a92aff6547f43229c6d92bd0bf0453",
+      "recurringWindows": [],
+      "exactWindows": [
+        { "start": "2027-06-08", "end": "2027-06-09" },
+        { "start": "2028-05-28", "end": "2028-05-29" },
+        { "start": "2029-06-15", "end": "2029-06-16" },
+        { "start": "2030-06-04", "end": "2030-06-05" }
+      ],
+      "light": {
+        "primary": "#1E6F50",
+        "primaryLight": "#D9F2E6",
+        "secondary": "#C77D26",
+        "background": "#EDF6F0",
+        "softBorder": "#C6E3D2",
+        "heroCardBg": "#175940",
+        "subtleSurface": "#E2F0E8",
+        "onPrimaryContainer": "#0C3B29"
+      },
+      "dark": {
+        "primary": "#5AD4A2",
+        "primaryLight": "#163B2D",
+        "secondary": "#F0B05B",
+        "background": "#0F1A15",
+        "cardSurface": "#182922",
+        "softBorder": "#2C473C",
+        "heroCardBg": "#16523B",
+        "subtleSurface": "#1F332B",
+        "onPrimaryContainer": "#D2FAE9"
+      }
+    },
+    {
+      "id": "FESTIVAL_MID_AUTUMN",
+      "shortTitle": "中秋滿月",
+      "displayTitle": "中秋・金桂玉兔月",
+      "badgeName": "中秋限定",
+      "poeticSubtitle": "月色靛藍映暖金滿月與桂香，月圓人團圓",
+      "greetingBanner": "中秋快樂！金桂滿月限定主題陪你賞月過節",
+      "dateRangeLabel": "八月十四 – 十五限定",
+      "particleStyle": "MOON_OSMANTHUS",
+      "particleColors": ["#F2C45A", "#FFE49E", "#D99A26", "#9CB4E8"],
+      "emblemUrl": "https://conradhuang.github.io/cobook-app/themes/assets/festival_mid_autumn.webp",
+      "emblemSha256": "d45decc97b330558ba53b6f775631bf95ed1a8ce91fe4c9511d70680069ab198",
+      "recurringWindows": [],
+      "exactWindows": [
+        { "start": "2027-09-14", "end": "2027-09-15" },
+        { "start": "2028-10-02", "end": "2028-10-03" },
+        { "start": "2029-09-21", "end": "2029-09-22" },
+        { "start": "2030-09-11", "end": "2030-09-12" }
+      ],
+      "light": {
+        "primary": "#2C4278",
+        "primaryLight": "#E0E8FA",
+        "secondary": "#D49622",
+        "background": "#F6F3EA",
+        "softBorder": "#E0D9C5",
+        "heroCardBg": "#223461",
+        "subtleSurface": "#EFEAD9",
+        "onPrimaryContainer": "#142245"
+      },
+      "dark": {
+        "primary": "#F2C65E",
+        "primaryLight": "#242F4D",
+        "secondary": "#95B3F2",
+        "background": "#101524",
+        "cardSurface": "#192138",
+        "softBorder": "#2F3D63",
+        "heroCardBg": "#243563",
+        "subtleSurface": "#202A47",
+        "onPrimaryContainer": "#FFEDC2"
+      }
+    },
+    {
+      "id": "FESTIVAL_HALLOWEEN",
+      "shortTitle": "萬聖南瓜",
+      "displayTitle": "萬聖節・魔法南瓜夜",
+      "badgeName": "萬聖限定",
+      "poeticSubtitle": "俏皮暖橘南瓜與魔幻紫星光，搞怪又可愛的秋夜",
+      "greetingBanner": "不給糖就記帳！萬聖節限定南瓜主題限時登場",
+      "dateRangeLabel": "10/30 – 10/31 限定",
+      "particleStyle": "HALLOWEEN_SPARK",
+      "particleColors": ["#F2842C", "#9B6AD6", "#FFBE5C", "#C299F0"],
+      "emblemUrl": "https://conradhuang.github.io/cobook-app/themes/assets/festival_halloween.webp",
+      "emblemSha256": "3a3df71c74aaa7d6cf613d69c4c28fb119cc329858232bc9e8887acb95a82140",
+      "recurringWindows": [
+        { "startMonth": 10, "startDay": 30, "endMonth": 10, "endDay": 31 }
+      ],
+      "exactWindows": [],
+      "light": {
+        "primary": "#C95A14",
+        "primaryLight": "#FDE5D2",
+        "secondary": "#673A8A",
+        "background": "#F9F0EA",
+        "softBorder": "#EBD4C5",
+        "heroCardBg": "#562F75",
+        "subtleSurface": "#F5E5DA",
+        "onPrimaryContainer": "#612904"
+      },
+      "dark": {
+        "primary": "#FF9B4A",
+        "primaryLight": "#3B224D",
+        "secondary": "#C499F5",
+        "background": "#17111E",
+        "cardSurface": "#241B2E",
+        "softBorder": "#433254",
+        "heroCardBg": "#4D296B",
+        "subtleSurface": "#2D223B",
+        "onPrimaryContainer": "#FFE2C7"
+      }
+    },
+    {
+      "id": "FESTIVAL_THANKSGIVING",
+      "shortTitle": "感恩豐收",
+      "displayTitle": "感恩節・暖麥楓紅季",
+      "badgeName": "感恩限定",
+      "poeticSubtitle": "肉桂楓葉與金黃麥穗，珍惜日常點滴的豐收暖意",
+      "greetingBanner": "感恩節快樂！期間限定金麥豐收主題已送達",
+      "dateRangeLabel": "11 月感恩節限定",
+      "particleStyle": "HARVEST_MAPLE",
+      "particleColors": ["#C75326", "#E5A53A", "#A83B1B", "#F2C96B"],
+      "emblemUrl": "https://conradhuang.github.io/cobook-app/themes/assets/festival_thanksgiving.webp",
+      "emblemSha256": "5d943969ee555dfe9fff845cfc36be4a0d29ae60496e74cd01201082cc3363ee",
+      "recurringWindows": [],
+      "exactWindows": [
+        { "start": "2027-11-25", "end": "2027-11-26" },
+        { "start": "2028-11-23", "end": "2028-11-24" },
+        { "start": "2029-11-22", "end": "2029-11-23" },
+        { "start": "2030-11-28", "end": "2030-11-29" }
+      ],
+      "light": {
+        "primary": "#A3481F",
+        "primaryLight": "#FAE2D4",
+        "secondary": "#C98B26",
+        "background": "#FAF1E6",
+        "softBorder": "#EBD4C0",
+        "heroCardBg": "#8A3B17",
+        "subtleSurface": "#F5E6D6",
+        "onPrimaryContainer": "#54210A"
+      },
+      "dark": {
+        "primary": "#F29463",
+        "primaryLight": "#452416",
+        "secondary": "#F2C366",
+        "background": "#1A120E",
+        "cardSurface": "#291D17",
+        "softBorder": "#4A3429",
+        "heroCardBg": "#783213",
+        "subtleSurface": "#33241C",
+        "onPrimaryContainer": "#FFE2D1"
+      }
+    }
+  ]
+}

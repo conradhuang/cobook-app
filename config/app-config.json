@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-20",
+  "invosPlayStoreUrl": "https://play.google.com/store/apps/details?id=tw.com.quickscanner.invoice",
+  "invosMcpEndpointUrl": "https://mdata-mcp.invos.com.tw/invoice/mcp",
+  "invosGuideWebUrl": "https://conradhuang.github.io/cobook-app/guides/invos-mcp.html",
+  "aiStudioKeyUrl": "https://aistudio.google.com/apikey",
+  "geminiGuideWebUrl": "https://conradhuang.github.io/cobook-app/",
+  "huggingFaceLiteRtUrl": "https://huggingface.co/litert-community",
+  "gemmaGuideWebUrl": "https://conradhuang.github.io/cobook-app/",
+  "geminiFreeQuotaNote": "",
+  "geminiModelPresets": [],
+  "slmModelVersion": "cobook-tinynet-v2",
+  "slmModelDownloadUrl": "https://github.com/conradhuang/cobook-app/releases/download/smart-engine-v2/cobook-smart-engine-v2.zip",
+  "slmModelSha256": "c6f5a8bcffcd3b902111d5b0dec8a99e7286c56bc4a45193785a531a3ee3d1ef",
+  "slmModelSizeBytes": 24032153
+}
