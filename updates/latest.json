@@ -1,9 +1,9 @@
 {
-  "versionCode": 95,
-  "versionName": "6.0.4",
-  "apkUrl": "https://drive.usercontent.google.com/download?id=17SOox0fYy_xT6j3Du2v-5s3QKOFHbzIi&export=download&confirm=t",
-  "sha256": "03b82d4c81f67e144cdbf8e8f183eb1ba1737f5277468d33e08a553d4e9e70dd",
-  "apkSizeBytes": 13143478,
+  "versionCode": 96,
+  "versionName": "6.0.5",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.0.5/CoBook-v6.0.5-direct.apk",
+  "sha256": "050effe9432ea2f6298b5f851bb84a4f890b10b3d75cab3bf6523411278423b3",
+  "apkSizeBytes": 13144780,
   "releaseDate": "2026-12-20",
-  "releaseNotes": "• 【橫向側邊導覽列同步置中「＋」記帳鍵】手機打橫時，「＋ 記一筆」按鈕與直向一致固定於正中央（明細｜統計｜＋｜定期｜設定），不再被擠到底部邊緣，並自動對應和紙手帳、瑞士精密、琉璃靜謐三款設計造型"
+  "releaseNotes": "• 【全新官方網站與高速更新通道】合記專屬品牌官網正式上線，版本檢查與安裝檔下載全面升級為穩定高速通道，不再受限於雲端硬碟流量額度\n• 【雙軌智慧更新機制】支援商店原生態更新與官方版本自動備援檢查，未來上架商店後無縫銜接，更新體驗更安心流暢\n• 【節日限定主題與離線引擎加速載入】同步優化節日主題與離線智慧引擎下載來源，並保留自動備援機制確保連線穩定"
 }
