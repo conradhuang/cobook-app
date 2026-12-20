@@ -1,6 +1,6 @@
 # 合記 CoBook 官方網站與公開發行資源
 
-把每日記帳，打造成一件日常藝術品。
+一款專為台灣日常打造的免費、無廣告記帳 App，支援個人與共享分帳、雲端發票同步與多款介面風格。
 
 - **官方網站**：https://conradhuang.github.io/cobook-app/
 - **隱私權政策**：https://conradhuang.github.io/cobook-app/privacy.html
