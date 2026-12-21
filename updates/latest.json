@@ -1,9 +1,9 @@
 {
-  "versionCode": 97,
-  "versionName": "6.0.6",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.0.6/CoBook-v6.0.6-direct.apk",
-  "sha256": "5a43ebd28067b88a1b4654d96b8c8f9c044de88f8a08556c638d555e9967c9e2",
-  "apkSizeBytes": 13436640,
+  "versionCode": 98,
+  "versionName": "6.0.7",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.0.7/CoBook-v6.0.7-direct.apk",
+  "sha256": "a91372a30397465956322cebaa905d691294a699af2d6fbb6e4a7d49b2352ae0",
+  "apkSizeBytes": 13436128,
   "releaseDate": "2026-12-21",
-  "releaseNotes": "• 【輸入備註時歷史推薦永遠可見】打備註彈出鍵盤時，上方收據卡片自動折疊成精簡單行摘要、備註框改為單行自動長高，並於鍵盤正上方固定顯示橫向滑動「推薦備註列」，邊打字邊即時依開頭相符排序，單指一點即填\n• 【問題回報改用官方支援頁】設定頁意見回饋改連至合記官方回報區，保護個人隱私並方便追蹤問題進度"
+  "releaseNotes": "• 【明細列表完整顯示記帳人】在「全部帳本總覽」檢視共享帳本明細時，同步顯示帳本名與記帳人標籤，一眼分清每一筆是誰記的\n• 【速覽排版同步補齊記帳人與帳本標籤】切換為「速覽／標準／詳盡」任一種明細排版密度，共享帳本的記帳人資訊都能清楚顯示"
 }
