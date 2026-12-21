@@ -1,9 +1,9 @@
 {
-  "versionCode": 96,
-  "versionName": "6.0.5",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.0.5/CoBook-v6.0.5-direct.apk",
-  "sha256": "050effe9432ea2f6298b5f851bb84a4f890b10b3d75cab3bf6523411278423b3",
-  "apkSizeBytes": 13144780,
-  "releaseDate": "2026-12-20",
-  "releaseNotes": "• 【全新官方網站與高速更新通道】合記專屬品牌官網正式上線，版本檢查與安裝檔下載全面升級為穩定高速通道，不再受限於雲端硬碟流量額度\n• 【雙軌智慧更新機制】支援商店原生態更新與官方版本自動備援檢查，未來上架商店後無縫銜接，更新體驗更安心流暢\n• 【節日限定主題與離線引擎加速載入】同步優化節日主題與離線智慧引擎下載來源，並保留自動備援機制確保連線穩定"
+  "versionCode": 97,
+  "versionName": "6.0.6",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.0.6/CoBook-v6.0.6-direct.apk",
+  "sha256": "5a43ebd28067b88a1b4654d96b8c8f9c044de88f8a08556c638d555e9967c9e2",
+  "apkSizeBytes": 13436640,
+  "releaseDate": "2026-12-21",
+  "releaseNotes": "• 【輸入備註時歷史推薦永遠可見】打備註彈出鍵盤時，上方收據卡片自動折疊成精簡單行摘要、備註框改為單行自動長高，並於鍵盤正上方固定顯示橫向滑動「推薦備註列」，邊打字邊即時依開頭相符排序，單指一點即填\n• 【問題回報改用官方支援頁】設定頁意見回饋改連至合記官方回報區，保護個人隱私並方便追蹤問題進度"
 }
