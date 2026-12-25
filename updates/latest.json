@@ -1,9 +1,9 @@
 {
-  "versionCode": 98,
-  "versionName": "6.0.7",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.0.7/CoBook-v6.0.7-direct.apk",
-  "sha256": "a91372a30397465956322cebaa905d691294a699af2d6fbb6e4a7d49b2352ae0",
-  "apkSizeBytes": 13436128,
-  "releaseDate": "2026-12-21",
-  "releaseNotes": "• 【明細列表完整顯示記帳人】在「全部帳本總覽」檢視共享帳本明細時，同步顯示帳本名與記帳人標籤，一眼分清每一筆是誰記的\n• 【速覽排版同步補齊記帳人與帳本標籤】切換為「速覽／標準／詳盡」任一種明細排版密度，共享帳本的記帳人資訊都能清楚顯示"
+  "versionCode": 99,
+  "versionName": "6.0.8",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.0.8/CoBook-v6.0.8-direct.apk",
+  "sha256": "ee3d0b26eb8f8146e7dcdf39d55ab46fcef0c730ffbde04948042a697845b716",
+  "apkSizeBytes": 13444884,
+  "releaseDate": "2026-12-25",
+  "releaseNotes": "• 【輸入備註即時提供 Top 3 建議分類膠囊】在備註框正下方即時列出最多 3 個最可能的分類（帶專屬圖示），不必收鍵盤就能單指一鍵切換，徹底解決過去常沒跳出建議的問題\n• 【放寬同家族與日常短詞辨識】補強台灣甜點、烘焙、飲品、點心與醫療等日常詞彙，讓「飲食 ↔ 飲料點心／早午晚餐」與「購物 ↔ 日用品」皆可自然推薦\n• 【優先學習個人記帳習慣】曾經歸類過的備註或相似消費會優先排在第一顆（標記 ★），並支援未下載離線引擎時的即時備援建議"
 }
