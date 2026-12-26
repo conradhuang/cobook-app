@@ -1,9 +1,9 @@
 {
-  "versionCode": 99,
-  "versionName": "6.0.8",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.0.8/CoBook-v6.0.8-direct.apk",
-  "sha256": "ee3d0b26eb8f8146e7dcdf39d55ab46fcef0c730ffbde04948042a697845b716",
-  "apkSizeBytes": 13444884,
-  "releaseDate": "2026-12-25",
-  "releaseNotes": "• 【輸入備註即時提供 Top 3 建議分類膠囊】在備註框正下方即時列出最多 3 個最可能的分類（帶專屬圖示），不必收鍵盤就能單指一鍵切換，徹底解決過去常沒跳出建議的問題\n• 【放寬同家族與日常短詞辨識】補強台灣甜點、烘焙、飲品、點心與醫療等日常詞彙，讓「飲食 ↔ 飲料點心／早午晚餐」與「購物 ↔ 日用品」皆可自然推薦\n• 【優先學習個人記帳習慣】曾經歸類過的備註或相似消費會優先排在第一顆（標記 ★），並支援未下載離線引擎時的即時備援建議"
+  "versionCode": 100,
+  "versionName": "6.0.9",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.0.9/CoBook-v6.0.9-direct.apk",
+  "sha256": "c310e5078285a8153187b5bf0e1ba1699cd8eae5b76470f91403d2b6d2e127f0",
+  "apkSizeBytes": 13446592,
+  "releaseDate": "2026-12-26",
+  "releaseNotes": "• 【明細列表一眼辨識「發票」自動入帳】凡透過電子發票自動同步或帶入發票明細的紀錄，皆於「速覽／標準／詳錄」三種排版顯示醒目暖金色「發票」徽章，滑動帳本一眼就能分辨\n• 【備註編輯區依不同手機螢幕自動配置】鍵盤彈出後若空間充裕，直接將多行推薦備註緊貼於建議分類下方、不再浪費中間留白；小螢幕或高鍵盤機型則自動切換為底部固定橫滑推薦列，同時修正衝突的「改分類：其他」膠囊\n• 【節慶限定主題顯示與連線重試優化】外觀設定頁同步呈現節慶專屬徽章與名稱、改善淺色模式飄雪辨識度，並避免網路瞬斷時當日漏抓限定主題"
 }
