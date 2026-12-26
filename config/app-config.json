@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-20",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-26",
   "invosPlayStoreUrl": "https://play.google.com/store/apps/details?id=tw.com.quickscanner.invoice",
   "invosMcpEndpointUrl": "https://mdata-mcp.invos.com.tw/invoice/mcp",
   "invosGuideWebUrl": "https://conradhuang.github.io/cobook-app/guides/invos-mcp.html",
@@ -13,5 +13,9 @@
   "slmModelVersion": "cobook-tinynet-v2",
   "slmModelDownloadUrl": "https://github.com/conradhuang/cobook-app/releases/download/smart-engine-v2/cobook-smart-engine-v2.zip",
   "slmModelSha256": "c6f5a8bcffcd3b902111d5b0dec8a99e7286c56bc4a45193785a531a3ee3d1ef",
-  "slmModelSizeBytes": 24032153
+  "slmModelSizeBytes": 24032153,
+  "slmV4ModelVersion": "cobook-tinynet-v4",
+  "slmV4ModelDownloadUrl": "https://github.com/conradhuang/cobook-app/releases/download/smart-engine-v4/cobook-smart-engine-v4.zip",
+  "slmV4ModelSha256": "be3d582c8d0e13529c10f0d848634b393a6423bc46da3c6d4f04ddfd59865472",
+  "slmV4ModelSizeBytes": 25371245
 }
