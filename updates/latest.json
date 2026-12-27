@@ -1,9 +1,9 @@
 {
-  "versionCode": 107,
-  "versionName": "6.1.4",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.1.4/CoBook-v6.1.4-direct.apk",
-  "sha256": "3addbc8cc16f97f80697919ff2283fefbd5919d4800e4c20b37c978b80e76f6a",
-  "apkSizeBytes": 13439992,
+  "versionCode": 108,
+  "versionName": "6.1.5",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.1.5/CoBook-v6.1.5-direct.apk",
+  "sha256": "556773f60aacd908b4ae4bb13b2cff495cc88faf11f3c54c6edd2a5882efb1e4",
+  "apkSizeBytes": 13440620,
   "releaseDate": "2026-12-27",
-  "releaseNotes": "• 【精簡瘦身・專注雲端電子發票自動記帳】全面移除行動支付與銀行推播通知讀取功能，不再需要系統通知存取權限，整體更省電、隱私更單純、介面更俐落\n• 【設定頁聚焦「雲端電子發票與載具掃碼」】整理自動記帳入口，集中提供發票存摺多期雲端載具同步、自動分類與防重、對獎查詢，以及紙本電子發票雙碼快速掃描\n• 【同步更新新手導覽與隱私權說明】配合功能精簡，一併整理導覽介紹、設定快捷卡片與官方隱私權政策，所有既有帳本資料皆完整保留無需額外操作"
+  "releaseNotes": "• 【帳戶與分類管理標籤排版最佳化】修正較長帳戶名稱（如信用卡）或分類名稱旁「負債・信用」「未使用」等標籤被擠壓成直排的問題，版面更整齊易讀\n• 【佈景主題設定與即時預覽視窗精修】修正設定首頁「十二月花語與節日佈景」在套用長節日名稱時被擠壓換行的情形，並修正預覽卡片中「當月自動」與節日標籤斷字問題\n• 【琉璃風格主題選擇器視覺修正】為主題選擇視窗補上頂部狀態列安全留白並優化彈窗底色，避免與系統狀態列重疊或透出底層文字"
 }
