@@ -1,9 +1,9 @@
 {
-  "versionCode": 106,
-  "versionName": "6.1.3",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.1.3/CoBook-v6.1.3-direct.apk",
-  "sha256": "0c33f12b664e26dbfe13ff686f410b44efc08b328124af68afe3133541128162",
-  "apkSizeBytes": 13491992,
+  "versionCode": 107,
+  "versionName": "6.1.4",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.1.4/CoBook-v6.1.4-direct.apk",
+  "sha256": "3addbc8cc16f97f80697919ff2283fefbd5919d4800e4c20b37c978b80e76f6a",
+  "apkSizeBytes": 13439992,
   "releaseDate": "2026-12-27",
-  "releaseNotes": "• 【AI 深度財務洞察提示詞大升級＋即時複製回饋】全新洞察導向提示詞，貼給常用 AI 後不只繪製圖表，還會主動分析支出異常暴衝、隱形小額漏財、常去商家習慣、共享帳本負擔差異與下個月 Top 3 行動建議；點擊複製按鈕即刻變色打勾並跳出明確提示\n• 【共享帳本成員名稱全站統一更聰明】跨月份整合同一位成員的新舊暱稱，無論在明細列表、統計圖表、分類下鑽、自動分帳或匯出 CSV 都能保持一致；若偵測到不同裝置留下的相似名稱，也在統計頁提供一鍵合併提示\n• 【推播自動記帳聚焦常用支付與刷卡】已移除 LINE 通知感應以避免與雲端載具重複或干擾，持續支援街口支付、全支付、悠遊付、Google Pay 與台灣各大銀行刷卡推播"
+  "releaseNotes": "• 【精簡瘦身・專注雲端電子發票自動記帳】全面移除行動支付與銀行推播通知讀取功能，不再需要系統通知存取權限，整體更省電、隱私更單純、介面更俐落\n• 【設定頁聚焦「雲端電子發票與載具掃碼」】整理自動記帳入口，集中提供發票存摺多期雲端載具同步、自動分類與防重、對獎查詢，以及紙本電子發票雙碼快速掃描\n• 【同步更新新手導覽與隱私權說明】配合功能精簡，一併整理導覽介紹、設定快捷卡片與官方隱私權政策，所有既有帳本資料皆完整保留無需額外操作"
 }
