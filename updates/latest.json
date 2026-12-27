@@ -1,9 +1,9 @@
 {
-  "versionCode": 104,
-  "versionName": "6.1.1",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.1.1/CoBook-v6.1.1-direct.apk",
-  "sha256": "94a97fb67d037b4f343f4f7e0f461b0f00ac0318d283a842821b86029712ffaf",
-  "apkSizeBytes": 13473644,
-  "releaseDate": "2026-12-26",
-  "releaseNotes": "• 【備註輸入體驗更清爽】開始輸入自訂備註時，僅顯示真正相符的歷史備註補全，不再出現與目前內容無關的分類預設推薦；同時修正「飲食」分類的預設推薦詞彙\n• 【離線智慧引擎小修繕】優化離線引擎升級完成提示與相關說明文案，讓日常記帳體驗更順手"
+  "versionCode": 105,
+  "versionName": "6.1.2",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.1.2/CoBook-v6.1.2-direct.apk",
+  "sha256": "f168219bb2e08b1728253f10718e869571cc9a50e6add7133843c8a147045962",
+  "apkSizeBytes": 13477800,
+  "releaseDate": "2026-12-27",
+  "releaseNotes": "• 【明細卡片全新動態 1–3 行排版】依照每筆帳目的內容多寡與螢幕寬度自動伸縮行數：單純無備註紀錄精簡收合、共享帳本的帳本與記帳人標籤空間足夠時自動併入第一行，放不下才優雅換行，分類名稱永遠清晰不被截斷\n• 【長發票與詳細備註一次看更多】當第一行空間精簡收合後，多出來的行數會自動留給備註展開（最多三行，超過才於尾端以「…」提示），瀏覽明細一眼看清消費內容"
 }
