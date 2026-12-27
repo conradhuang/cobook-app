@@ -1,9 +1,9 @@
 {
-  "versionCode": 105,
-  "versionName": "6.1.2",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.1.2/CoBook-v6.1.2-direct.apk",
-  "sha256": "f168219bb2e08b1728253f10718e869571cc9a50e6add7133843c8a147045962",
-  "apkSizeBytes": 13477800,
+  "versionCode": 106,
+  "versionName": "6.1.3",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.1.3/CoBook-v6.1.3-direct.apk",
+  "sha256": "0c33f12b664e26dbfe13ff686f410b44efc08b328124af68afe3133541128162",
+  "apkSizeBytes": 13491992,
   "releaseDate": "2026-12-27",
-  "releaseNotes": "• 【明細卡片全新動態 1–3 行排版】依照每筆帳目的內容多寡與螢幕寬度自動伸縮行數：單純無備註紀錄精簡收合、共享帳本的帳本與記帳人標籤空間足夠時自動併入第一行，放不下才優雅換行，分類名稱永遠清晰不被截斷\n• 【長發票與詳細備註一次看更多】當第一行空間精簡收合後，多出來的行數會自動留給備註展開（最多三行，超過才於尾端以「…」提示），瀏覽明細一眼看清消費內容"
+  "releaseNotes": "• 【AI 深度財務洞察提示詞大升級＋即時複製回饋】全新洞察導向提示詞，貼給常用 AI 後不只繪製圖表，還會主動分析支出異常暴衝、隱形小額漏財、常去商家習慣、共享帳本負擔差異與下個月 Top 3 行動建議；點擊複製按鈕即刻變色打勾並跳出明確提示\n• 【共享帳本成員名稱全站統一更聰明】跨月份整合同一位成員的新舊暱稱，無論在明細列表、統計圖表、分類下鑽、自動分帳或匯出 CSV 都能保持一致；若偵測到不同裝置留下的相似名稱，也在統計頁提供一鍵合併提示\n• 【推播自動記帳聚焦常用支付與刷卡】已移除 LINE 通知感應以避免與雲端載具重複或干擾，持續支援街口支付、全支付、悠遊付、Google Pay 與台灣各大銀行刷卡推播"
 }
