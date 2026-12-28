@@ -1,9 +1,9 @@
 {
-  "versionCode": 108,
-  "versionName": "6.1.5",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.1.5/CoBook-v6.1.5-direct.apk",
-  "sha256": "556773f60aacd908b4ae4bb13b2cff495cc88faf11f3c54c6edd2a5882efb1e4",
-  "apkSizeBytes": 13440620,
-  "releaseDate": "2026-12-27",
-  "releaseNotes": "• 【帳戶與分類管理標籤排版最佳化】修正較長帳戶名稱（如信用卡）或分類名稱旁「負債・信用」「未使用」等標籤被擠壓成直排的問題，版面更整齊易讀\n• 【佈景主題設定與即時預覽視窗精修】修正設定首頁「十二月花語與節日佈景」在套用長節日名稱時被擠壓換行的情形，並修正預覽卡片中「當月自動」與節日標籤斷字問題\n• 【琉璃風格主題選擇器視覺修正】為主題選擇視窗補上頂部狀態列安全留白並優化彈窗底色，避免與系統狀態列重疊或透出底層文字"
+  "versionCode": 109,
+  "versionName": "6.1.6",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.1.6/CoBook-v6.1.6-direct.apk",
+  "sha256": "6cd624081399ffe8a6006301ff1e322807b0cfa8149bc514b67df65a7a90d94e",
+  "apkSizeBytes": 13444376,
+  "releaseDate": "2026-12-28",
+  "releaseNotes": "• 【重複記帳清理介面與智慧複核升級】修正底部「一鍵清理」與確認按鈕被螢幕下緣截斷的問題，讓操作鈕始終完整清楚；並強化電子發票號碼比對，發票號碼相同時不再誤判為非重複\n• 【日曆篩選自然捲動更寬敞】瀏覽日曆篩選明細時，往下滑動會自然將上方月曆往上推開，留出幾乎全螢幕的可視空間給清單，點上方篩選細條即可一鍵滑回月曆\n• 【智慧分類建議不再來回反覆推薦】修正編輯紀錄時剛改用推薦分類、立刻又反過來推薦舊分類的循環問題，切換或手動選好分類後介面保持清爽不打擾"
 }
