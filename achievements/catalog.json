@@ -10,7 +10,9 @@
       "mood": "呼嚕打盹中",
       "motion": "STROLL_SLEEPY",
       "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_orange_tabby.webp",
-      "sha256": "734484ee2f7ce7129781e73bc9ff1867e762b0d205ac3cb105550a01a8633ccf"
+      "sha256": "734484ee2f7ce7129781e73bc9ff1867e762b0d205ac3cb105550a01a8633ccf",
+      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_orange_tabby_anim.webp",
+      "animSha256": "ac4279e5b0c46a5b6611fe3ea7910550efa9d16a38eb501d9ae5d0ca3ad94ef5"
     },
     {
       "id": "pet_shiba",
@@ -20,7 +22,9 @@
       "mood": "開心搖尾巴",
       "motion": "STROLL_HAPPY",
       "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_shiba.webp",
-      "sha256": "362f53240a36ccf35e1701ac97a2059ca6ba7fe9f245d60a906c0c13220dcb0c"
+      "sha256": "362f53240a36ccf35e1701ac97a2059ca6ba7fe9f245d60a906c0c13220dcb0c",
+      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_shiba_anim.webp",
+      "animSha256": "835fa2c9c98854d7698329d976f526fab9ba449a15b4b0ff31c8bbdc3fdfb558"
     },
     {
       "id": "pet_capybara",
@@ -30,7 +34,9 @@
       "mood": "佛系穩健理財",
       "motion": "STROLL_ZEN",
       "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_capybara.webp",
-      "sha256": "c180c706c4437872602c82fb5563e72ed4f6f5f5b6b2034f32422ec5867c2074"
+      "sha256": "c180c706c4437872602c82fb5563e72ed4f6f5f5b6b2034f32422ec5867c2074",
+      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_capybara_anim.webp",
+      "animSha256": "32800283f46c192fa12921e0c15c2c6258a28421cbe064dd278de05cb59979e6"
     },
     {
       "id": "pet_corgi",
@@ -40,7 +46,9 @@
       "mood": "小短腿巡邏中",
       "motion": "STROLL_BOUNCY",
       "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_corgi.webp",
-      "sha256": "4fd70e30079ee989ee04d7f67661c85db0278053606be9b769d1c18df31bd751"
+      "sha256": "4fd70e30079ee989ee04d7f67661c85db0278053606be9b769d1c18df31bd751",
+      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_corgi_anim.webp",
+      "animSha256": "025bdb6ca8cf33f6f434368c759fab2426a8cc4c6027b8436a53cd9a5b4fbc00"
     },
     {
       "id": "pet_calico_lucky",
@@ -50,7 +58,9 @@
       "mood": "招財納福中",
       "motion": "STROLL_HAPPY",
       "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_calico_lucky.webp",
-      "sha256": "843ca89c5dc676aa7ad5474d1b542240ac53e3520bbc7f81c1d37ce0ca3098a0"
+      "sha256": "843ca89c5dc676aa7ad5474d1b542240ac53e3520bbc7f81c1d37ce0ca3098a0",
+      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_calico_lucky_anim.webp",
+      "animSha256": "3aa9717f9e48ae8778e0f3685fa1e6f83ba27fdb2e9642c291e20f1cefaf9e53"
     },
     {
       "id": "pet_formosan_bear",
@@ -60,7 +70,9 @@
       "mood": "抱緊小豬撲滿",
       "motion": "STROLL_COZY",
       "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_formosan_bear.webp",
-      "sha256": "5c2d44a37e9b0314d3975a3cf39dc954716c9a7a407ee93ded221938f1faa54c"
+      "sha256": "5c2d44a37e9b0314d3975a3cf39dc954716c9a7a407ee93ded221938f1faa54c",
+      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_formosan_bear_anim.webp",
+      "animSha256": "c07ee4cc4877677005da3f595c84bc1a11a23dd5b70662f72a17ce99a9ac7cad"
     },
     {
       "id": "pet_otter",
@@ -70,7 +82,9 @@
       "mood": "隨波漫遊中",
       "motion": "STROLL_FLOAT",
       "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_otter.webp",
-      "sha256": "f56adcde53e065114847096fb7b26516855e729d2b0b55246b836cdc5ad2f612"
+      "sha256": "f56adcde53e065114847096fb7b26516855e729d2b0b55246b836cdc5ad2f612",
+      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_otter_anim.webp",
+      "animSha256": "e1b5a7eafc22cd103ecc0b286d51591828cf7b47d4cd74c83612e11960c782a3"
     },
     {
       "id": "pet_java_sparrow",
@@ -80,7 +94,9 @@
       "mood": "輕盈跳躍陪伴",
       "motion": "STROLL_HOP",
       "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_java_sparrow.webp",
-      "sha256": "442f1b7414c889ccd8feaf7d27cb87e34ee9ecca27464d1d227c3fa9edad217a"
+      "sha256": "442f1b7414c889ccd8feaf7d27cb87e34ee9ecca27464d1d227c3fa9edad217a",
+      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_java_sparrow_anim.webp",
+      "animSha256": "42ea340c503b65bfadcdbb67d01536357f33cc1adeec660afa507f31ea3e335d"
     }
   ],
   "stampAssets": {
