@@ -1,9 +1,9 @@
 {
-  "versionCode": 115,
-  "versionName": "6.3.2",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.3.2/CoBook-v6.3.2-direct.apk",
-  "sha256": "a851ee922d2a8dc985631cc95b2864ec5997bd420ef7d809ff43e16dba6042a4",
-  "apkSizeBytes": 13516580,
+  "versionCode": 116,
+  "versionName": "6.4.0",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.4.0/CoBook-v6.4.0-direct.apk",
+  "sha256": "a49f6d3260329a7a37c0c8bfd7aba50b105a1680595229b2eb407169ecd107c9",
+  "apkSizeBytes": 13527604,
   "releaseDate": "2026-12-30",
-  "releaseNotes": "• 【修正拖移後面向方向】現在不論快拖或慢拖，只要由左往右拖移，小夥伴就會柔順轉身並最終面向右邊；由右往左拖移則面向左邊，放下或著陸後也不會突然翻錯方向\n• 【動作過渡銜接更流暢自然】全面加入 60fps 連續阻尼平滑、柔順轉身、起走前微蹲蓄力與停下坐姿 Q 彈緩衝，並將每次打哈欠調整為完整的緩緩吸氣伸展再放鬆曲線，大幅減少動作切換時的生硬跳動與殘影感"
+  "releaseNotes": "• 【全面穩定性與資料安全強化】雲端與檔案還原改採原子交易保護，萬一還原中斷絕不清空現有資料；刪除共享帳本同步停止背景監聽，並強化偏好設定檔自動復原與超大匯入檔防呆保護\n• 【掃碼與日常滑動更順暢省電】修正掃描發票或邀請碼後相機資源即時釋放，並將圖片解碼、成就進度計算與輔助解碼全部移至背景執行緒加上記憶體快取，打開成就花房、寵物小屋與切換頁面不再卡頓\n• 【更尊重隱私與完善品質診斷】使用者關閉「匿名使用統計與當機回報」後，連冷啟動與背景排程皆完全停止傳送；並同步更新隱私權政策頁面，為後續正式上架做好準備"
 }

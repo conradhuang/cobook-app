@@ -23,23 +23,24 @@
     <div class="nav"><a href="./index.html">← 返回合記 CoBook 首頁</a> ｜ <a href="./account-deletion.html">帳號與資料刪除說明</a></div>
     <div class="card">
       <h1>合記 CoBook 隱私權政策 (Privacy Policy)</h1>
-      <div class="meta">最後更新日期 Last Updated: 2026-12-27 ｜ 應用程式套件 Package: <code>com.conradhuang.cobook</code></div>
+      <div class="meta">最後更新日期 Last Updated: 2026-12-30 ｜ 應用程式套件 Package: <code>com.conradhuang.cobook</code></div>
 
       <h2>一、資料儲存原則（離線優先）</h2>
-      <p><strong>合記 (CoBook)</strong> 採用「離線優先（Offline-First）」設計。您建立的個人帳本、私密帳本、交易明細、預算與自訂分類預設僅儲存在您手機本機資料庫中，不會在未經您主動啟用雲端功能的情況下上傳至任何伺服器。</p>
+      <p><strong>合記 (CoBook)</strong> 採用「離線優先（Offline-First）」設計。您建立的個人帳本、私密帳本、交易明細、預算、自訂分類、成就進度與溫室花房預設僅儲存在您手機本機資料庫中，不會在未經您主動啟用雲端功能的情況下上傳至任何伺服器。</p>
 
       <h2>二、我們收集與使用的資料</h2>
       <ul>
         <li><strong>多人共享帳本（Firebase Authentication 與 Cloud Firestore，選用）</strong>：當您登入 Google 或 Email 帳號並主動開啟共享帳本同步時，我們會透過 Google Firebase 儲存您的帳號識別碼（UID）、Email、顯示暱稱，以及您選擇設為「多人共享」之帳本內的收支與定期排程資料，以提供邀請碼加入與即時雙向同步功能。「私密帳本」與未共享的個人帳本絕不會同步給其他成員。</li>
         <li><strong>Google Drive 雲端備份（<code>drive.file</code> 權限，選用）</strong>：當您授權連結 Google Drive 備份功能時，合記僅使用 <code>https://www.googleapis.com/auth/drive.file</code> 最小權限，於您的個人 Google Drive 建立 <code>CoBook_Backups</code> 資料夾並存取由合記自身建立的備份檔，不會讀取、修改或存取您 Google Drive 內的其他檔案。</li>
-        <li><strong>匿名使用統計與當機回報（Firebase Analytics 與 Firebase Crashlytics）</strong>：為持續改善應用程式穩定度與操作體驗，我們使用 Google Firebase Analytics（匿名事件統計、頁面瀏覽與應用程式執行個體識別碼）與 Firebase Crashlytics（當機堆疊追蹤、裝置型號與系統版本等診斷資訊）。<strong>我們絕不收集或回傳您的交易金額、備註內容、商家名稱或個人帳務明細</strong>。您可隨時於 App 內「<strong>設定 → 安全鎖、提醒與關於合記 → 匿名使用統計與當機回報</strong>」關閉此功能。</li>
-        <li><strong>相機權限（紙本電子發票 QR Code 掃描，選用）</strong>：僅於您主動點擊「掃發票」時呼叫相機進行<strong>本機端離線條碼解析</strong>，不會儲存或上傳任何影像或照片。</li>
+        <li><strong>匿名使用統計與當機回報（Firebase Analytics 與 Firebase Crashlytics）</strong>：為持續改善應用程式穩定度與操作體驗，我們使用 Google Firebase Analytics（匿名事件統計、頁面瀏覽與應用程式執行個體識別碼）與 Firebase Crashlytics（當機堆疊追蹤、去識別化帳號前綴、裝置型號與系統版本等診斷資訊）。<strong>我們絕不收集或回傳您的交易金額、備註內容、商家名稱或個人帳務明細</strong>。您可隨時於 App 內「<strong>設定 → 安全鎖、提醒與關於合記 → 匿名使用統計與當機回報</strong>」關閉此功能，關閉後連冷啟動與背景排程亦不會傳送。</li>
+        <li><strong>離線智慧分類匿名回饋（選用，預設關閉）</strong>：離線智慧分類完全於您的手機本機執行，不會傳送帳務資料。僅在您主動開啟「匿名分類回饋」開關時，App 才會將已去除姓名、金額、卡號、電話與發票號碼等個人資訊之簡化分類修正樣本批次上傳，協助改善後續版本準確度。</li>
+        <li><strong>相機權限（紙本電子發票與共享邀請碼 QR Code 掃描，選用）</strong>：僅於您主動點擊掃碼時呼叫相機進行<strong>本機端離線條碼解析</strong>，不會儲存或上傳任何影像或照片。</li>
         <li><strong>雲端電子發票載具同步（選用）</strong>：若您主動連結「發票存摺」唯讀授權金鑰，該金鑰僅儲存在您手機本機偏好設定中（絕不納入雲端設定備份），僅於同步時直接向發票存摺伺服器取得您本人的發票明細，不會傳送給任何第三方。</li>
-        <li><strong>公開匯率查詢（選用）</strong>：當您記帳切換外幣或手動更新匯率時，App 僅向公開匯率服務（Frankfurter / Open Exchange Rates API）查詢指定日期之幣別匯率，不傳送任何個人資料。</li>
+        <li><strong>公開匯率與主題素材查詢（選用）</strong>：當您切換外幣、下載節日佈景或寵物水彩插畫時，App 僅向公開靜態資源與公開匯率服務（Frankfurter / Open Exchange Rates）下載素材與當日匯率，不傳送任何個人資料。</li>
       </ul>
 
       <h2>三、資料分享與第三方服務</h2>
-      <p>我們不會販售、出租或將您的記帳與個人資料提供給廣告商或第三方行銷機構。本應用程式僅使用 Google 提供的基礎雲端與診斷服務（Google Firebase Auth、Cloud Firestore、Firebase Analytics、Firebase Crashlytics 與 Google Drive API）執行您主動開啟之功能及品質改善，所有網路傳輸均以 HTTPS/TLS 加密。</p>
+      <p>本應用程式完全無廣告，絕不會販售、出租或將您的記帳與個人資料提供給廣告商或第三方行銷機構，並已於系統權限中移除廣告識別碼（AD_ID）。本應用程式僅使用 Google 提供的基礎雲端與診斷服務（Google Firebase Auth、Cloud Firestore、Firebase Analytics、Firebase Crashlytics 與 Google Drive）執行您主動開啟之功能及品質改善，所有網路傳輸均以 HTTPS/TLS 加密。</p>
 
       <h2>四、資料保留與刪除權利</h2>
       <p>您可以隨時於 App 內「<strong>設定 → 多人共享帳本與權限 → 永久刪除雲端帳號與資料</strong>」一鍵永久刪除您的 Firebase 帳號與雲端同步資料，或透過網頁申請刪除。詳細步驟請參閱：<a href="./account-deletion.html">帳號與資料刪除說明</a>。</p>
@@ -50,14 +51,15 @@
       <hr style="border:none;border-top:1px solid var(--border);margin:28px 0;">
 
       <h2>English Summary (Privacy Policy)</h2>
-      <p><strong>CoBook (com.conradhuang.cobook)</strong> is an offline-first personal and shared bookkeeping app. All personal and private ledgers remain stored locally on your device unless you explicitly opt in to cloud features:</p>
+      <p><strong>CoBook (com.conradhuang.cobook)</strong> is an offline-first, ad-free personal and shared bookkeeping app. All personal and private ledgers remain stored locally on your device unless you explicitly opt in to cloud features:</p>
       <ul>
         <li><strong>Firebase Auth &amp; Cloud Firestore (Optional)</strong>: Used only when you sign in and enable Shared Ledgers to sync transactions among invited members (stores UID, email, display name, and shared ledger entries).</li>
         <li><strong>Google Drive Backup (<code>drive.file</code> scope, Optional)</strong>: Used only when you authorize backup/restore. CoBook only creates and accesses its own backup files in your personal Drive's <code>CoBook_Backups</code> folder and cannot read other Drive files.</li>
-        <li><strong>Anonymous Analytics &amp; Crash Reporting (Firebase Analytics &amp; Crashlytics)</strong>: Collects anonymized feature usage events, crash stack traces, and device/OS diagnostics solely to improve app stability and UX. Transaction amounts, notes, merchant names, and financial details are <strong>never</strong> logged. You can opt out anytime in <em>Settings → Security &amp; About → Anonymous Analytics &amp; Crash Reporting</em>.</li>
-        <li><strong>Camera (Optional)</strong>: Used exclusively for on-device Taiwan e-invoice QR code scanning; images are never saved or uploaded.</li>
+        <li><strong>Anonymous Analytics &amp; Crash Reporting (Firebase Analytics &amp; Crashlytics)</strong>: Collects anonymized feature usage events, crash stack traces, an anonymized account prefix, and device/OS diagnostics solely to improve app stability and UX. Transaction amounts, notes, merchant names, and financial details are <strong>never</strong> logged. You can opt out anytime in <em>Settings → Security &amp; About → Anonymous Analytics &amp; Crash Reporting</em>.</li>
+        <li><strong>On-Device Smart Categorization Feedback (Opt-In, Default Off)</strong>: Smart categorization runs 100% locally on your device. Only if you explicitly opt in, PII-scrubbed category correction pairs (with all amounts, phone numbers, card digits, and invoice numbers stripped) may be uploaded to improve future model quality.</li>
+        <li><strong>Camera (Optional)</strong>: Used exclusively for on-device e-invoice and invite QR code scanning; images are never saved or uploaded.</li>
         <li><strong>Cloud E-Invoice Sync (Optional)</strong>: If you connect a read-only e-invoice sync key, it is stored solely on your device (never included in cloud settings backups) and used only to fetch your own e-invoices upon sync.</li>
-        <li><strong>No Ads / No Data Selling</strong>: We never sell or share your personal or financial data with advertisers. All network traffic is encrypted in transit via HTTPS/TLS.</li>
+        <li><strong>No Ads / No Data Selling</strong>: CoBook strips Android Advertising ID permissions and never sells or shares data with advertisers. All network traffic is encrypted in transit via HTTPS/TLS.</li>
         <li><strong>Account &amp; Data Deletion</strong>: Delete your cloud account and synced data anytime in-app via <em>Settings → Permanently Delete Cloud Account</em>, or see our <a href="./account-deletion.html">Account Deletion Guide</a>.</li>
       </ul>
 
