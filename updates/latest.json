@@ -1,9 +1,9 @@
 {
-  "versionCode": 114,
-  "versionName": "6.3.1",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.3.1/CoBook-v6.3.1-direct.apk",
-  "sha256": "b88c58c325ba3c64938b801847ccb76493051e383b5dcdb702d5fef4c397cd8d",
-  "apkSizeBytes": 13514772,
-  "releaseDate": "2026-12-29",
-  "releaseNotes": "• 【修正 8 隻小夥伴體型比例忽大忽小】全部 8 組動作與表情圖集全面改用統一角色比例重新對齊，無論走路、奔跑、坐下、打哈欠、大笑或被拎起來，頭圍與身體大小 100% 一致不突兀\n• 【動作更絲滑流暢・白文鳥真實滑翔飛行】加入柔順的連續過渡補幀與自然步頻起伏，告別生硬跳格；白文鳥改為更貼近真實小鳥的「輕快拍翅 2–3 下 → 優雅滑翔一段」波浪飛法，走路小夥伴到定點前也會自然放慢坐下\n• 【貼近真實小動物的從容作息】大幅放緩動作與表情切換頻率，現在小夥伴多數時間會安靜呼吸陪你記帳（休息 8–14 秒、棲息角落 14–22 秒），偶爾才慵懶地緩緩打一個大哈欠或轉頭張望，等你點牠一下才開心大笑回應，不再顯得過動"
+  "versionCode": 115,
+  "versionName": "6.3.2",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.3.2/CoBook-v6.3.2-direct.apk",
+  "sha256": "a851ee922d2a8dc985631cc95b2864ec5997bd420ef7d809ff43e16dba6042a4",
+  "apkSizeBytes": 13516580,
+  "releaseDate": "2026-12-30",
+  "releaseNotes": "• 【修正拖移後面向方向】現在不論快拖或慢拖，只要由左往右拖移，小夥伴就會柔順轉身並最終面向右邊；由右往左拖移則面向左邊，放下或著陸後也不會突然翻錯方向\n• 【動作過渡銜接更流暢自然】全面加入 60fps 連續阻尼平滑、柔順轉身、起走前微蹲蓄力與停下坐姿 Q 彈緩衝，並將每次打哈欠調整為完整的緩緩吸氣伸展再放鬆曲線，大幅減少動作切換時的生硬跳動與殘影感"
 }
