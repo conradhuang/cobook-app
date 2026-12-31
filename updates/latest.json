@@ -1,9 +1,9 @@
 {
-  "versionCode": 117,
-  "versionName": "6.4.1",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.4.1/CoBook-v6.4.1-direct.apk",
-  "sha256": "87bfae72673030d1611bb733cf08e9caf08e387bf67b09e75c12e1682b0cff0c",
-  "apkSizeBytes": 13532876,
+  "versionCode": 118,
+  "versionName": "6.4.2",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.4.2/CoBook-v6.4.2-direct.apk",
+  "sha256": "ef867a3db0b212446205cd0b26dab87fd8f6d2150f9e6090f9fba9d35c0544a3",
+  "apkSizeBytes": 13535952,
   "releaseDate": "2026-12-31",
-  "releaseNotes": "• 【共享帳本成員快篩】在共享帳本明細頁新增精簡成員篩選列（僅多人共享帳本顯示，個人帳本不佔空間），點一下成員膠囊即可只看該成員的明細，並即時重算當期支出、收入、結餘與月曆每日金額\n• 【點記帳人標籤一鍵篩選】在明細列表中直接點擊任一筆記錄上的記帳人標籤，即可立即切換為只看該成員的記帳項目（再點一次或點「全部」還原），完整支援已合併的成員別名\n• 【搜尋同步支援合併別名】在明細搜尋欄輸入合併後的成員名稱，也能一次找出該成員所有歷史別名記錄"
+  "releaseNotes": "• 【共享帳本升級智慧增量同步】開啟 App 時改為只拉取上次同步後有新增或修改的記帳項目，大幅減少雲端流量消耗與手機電量，同時內建 60 分鐘跨裝置時差緩衝與離線補傳時間保護，確保每筆共享明細不遺漏\n• 【新裝置加入與還原自動完整同步】首次加入共享帳本、從備份還原或點擊「強制重新同步」時仍會完整拉取歷史明細，兼顧速度與資料完整度"
 }
