@@ -1,9 +1,9 @@
 {
-  "versionCode": 119,
-  "versionName": "6.4.3",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.4.3/CoBook-v6.4.3-direct.apk",
-  "sha256": "df4a8c5109ac201add145f756f398acc92764a7fea1366774e2a5a4866474e96",
-  "apkSizeBytes": 13565400,
+  "versionCode": 120,
+  "versionName": "6.4.4",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.4.4/CoBook-v6.4.4-direct.apk",
+  "sha256": "c97e120435b182b814753acab534810614ec650e2df92d937af4244ea306a726",
+  "apkSizeBytes": 13565988,
   "releaseDate": "2027-01-01",
-  "releaseNotes": "• 【新增手機本機自動備份（保留最新 7 份）】免登入即可每日自動備份至手機「下載 / CoBook_Backups」，超過 7 份自動清理最舊檔案不佔空間，並可隨時在設定頁一鍵挑選版本還原\n• 【匯出升級：一鍵存手機檔案＋寄回自己信箱】不論匯出目前帳本 CSV 或完整備份 JSON，皆支援一鍵存到手機「下載 / CoBook_Exports」、自選資料夾另存，或自動夾帶附件並帶入電子信箱寄回給自己\n• 【個人備份與多人共享登入解耦】純使用 Google Drive 備份個人帳本不再建立額外共享雲端帳號，日後想開啟或加入多人共享帳本時仍可一鍵無縫銜接"
+  "releaseNotes": "• 【圖檔與離線智慧引擎下載加速】將寵物動畫、節日主題插畫與合記離線智慧引擎切換至全新亞太高速節點，並具備三層自動備援機制，台灣與海外下載更快速穩定\n• 【下載續傳與容錯強化】下載離線智慧引擎時若主節點暫時忙碌，將自動無縫切換備援節點完成下載"
 }
