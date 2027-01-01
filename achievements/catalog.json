@@ -9,9 +9,9 @@
       "unlockLabel": "累積記帳 7 天解鎖",
       "mood": "呼嚕打盹中",
       "motion": "STROLL_SLEEPY",
-      "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_orange_tabby.webp",
+      "spriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_orange_tabby.webp",
       "sha256": "734484ee2f7ce7129781e73bc9ff1867e762b0d205ac3cb105550a01a8633ccf",
-      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_orange_tabby_anim.webp",
+      "animSpriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_orange_tabby_anim.webp",
       "animSha256": "e14888ec85dcd51361cca3cb11b0938ca03464ce468a822b854598069a7325ec"
     },
     {
@@ -21,9 +21,9 @@
       "unlockLabel": "累積記滿 100 筆解鎖",
       "mood": "開心搖尾巴",
       "motion": "STROLL_HAPPY",
-      "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_shiba.webp",
+      "spriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_shiba.webp",
       "sha256": "362f53240a36ccf35e1701ac97a2059ca6ba7fe9f245d60a906c0c13220dcb0c",
-      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_shiba_anim.webp",
+      "animSpriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_shiba_anim.webp",
       "animSha256": "dd62fdef706bc8bfbb5c2dca7e781c58e87be576df8b2f3d3d0a36912dedd7f4"
     },
     {
@@ -33,9 +33,9 @@
       "unlockLabel": "連續 3 個月守住預算",
       "mood": "佛系穩健理財",
       "motion": "STROLL_ZEN",
-      "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_capybara.webp",
+      "spriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_capybara.webp",
       "sha256": "c180c706c4437872602c82fb5563e72ed4f6f5f5b6b2034f32422ec5867c2074",
-      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_capybara_anim.webp",
+      "animSpriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_capybara_anim.webp",
       "animSha256": "4997ef403f50cd2418fa455fbdf98515b346759e856da509675ec7344170810e"
     },
     {
@@ -45,9 +45,9 @@
       "unlockLabel": "累積記帳 30 天解鎖",
       "mood": "小短腿巡邏中",
       "motion": "STROLL_BOUNCY",
-      "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_corgi.webp",
+      "spriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_corgi.webp",
       "sha256": "4fd70e30079ee989ee04d7f67661c85db0278053606be9b769d1c18df31bd751",
-      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_corgi_anim.webp",
+      "animSpriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_corgi_anim.webp",
       "animSha256": "35fac092bd4f352fb882221ac83dcec4e746de734b36c2f91e30448860bf0a87"
     },
     {
@@ -57,9 +57,9 @@
       "unlockLabel": "累積記滿 500 筆解鎖",
       "mood": "招財納福中",
       "motion": "STROLL_HAPPY",
-      "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_calico_lucky.webp",
+      "spriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_calico_lucky.webp",
       "sha256": "843ca89c5dc676aa7ad5474d1b542240ac53e3520bbc7f81c1d37ce0ca3098a0",
-      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_calico_lucky_anim.webp",
+      "animSpriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_calico_lucky_anim.webp",
       "animSha256": "4f2378e1b8324165aec32fe1bb3cb1c3faccd3b578d9cfab6ca46e45a61f8e51"
     },
     {
@@ -69,9 +69,9 @@
       "unlockLabel": "累積記帳 365 天解鎖",
       "mood": "抱緊小豬撲滿",
       "motion": "STROLL_COZY",
-      "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_formosan_bear.webp",
+      "spriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_formosan_bear.webp",
       "sha256": "5c2d44a37e9b0314d3975a3cf39dc954716c9a7a407ee93ded221938f1faa54c",
-      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_formosan_bear_anim.webp",
+      "animSpriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_formosan_bear_anim.webp",
       "animSha256": "4b7ebdad190821b423a63c99787e002df0bb5905aff6b4f197337963d7175a39"
     },
     {
@@ -81,9 +81,9 @@
       "unlockLabel": "共享帳本默契 7 天解鎖",
       "mood": "隨波漫遊中",
       "motion": "STROLL_FLOAT",
-      "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_otter.webp",
+      "spriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_otter.webp",
       "sha256": "f56adcde53e065114847096fb7b26516855e729d2b0b55246b836cdc5ad2f612",
-      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_otter_anim.webp",
+      "animSpriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_otter_anim.webp",
       "animSha256": "60d4cbe18febd36f7a77b3d6d1da5cfb50b364aa161df45fc20945348e06a4a6"
     },
     {
@@ -93,45 +93,45 @@
       "unlockLabel": "溫室收成 6 盆植物解鎖",
       "mood": "輕盈跳躍陪伴",
       "motion": "STROLL_HOP",
-      "spriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_java_sparrow.webp",
+      "spriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_java_sparrow.webp",
       "sha256": "442f1b7414c889ccd8feaf7d27cb87e34ee9ecca27464d1d227c3fa9edad217a",
-      "animSpriteUrl": "https://conradhuang.github.io/cobook-app/achievements/sprites/pet_java_sparrow_anim.webp",
+      "animSpriteUrl": "https://cobook-assets.secondbrain.one/achievements/sprites/pet_java_sparrow_anim.webp",
       "animSha256": "caf301fe18924b735f89059e481f6f3b5c65a37de2b3d1503efb226ffaefccb4"
     }
   ],
   "stampAssets": {
     "stamp_boba": {
-      "url": "https://conradhuang.github.io/cobook-app/achievements/sprites/stamp_boba.webp",
+      "url": "https://cobook-assets.secondbrain.one/achievements/sprites/stamp_boba.webp",
       "sha256": "0fe556898625b9aa89c5060f68afb6883d4c4a82fa7f74c5c941fd98af0d5a2e"
     },
     "stamp_yushan": {
-      "url": "https://conradhuang.github.io/cobook-app/achievements/sprites/stamp_yushan.webp",
+      "url": "https://cobook-assets.secondbrain.one/achievements/sprites/stamp_yushan.webp",
       "sha256": "0576e3d838ad248f13a68a6a603fb70514bed807a612e9f8647ec665aac6765d"
     },
     "stamp_bear_paw": {
-      "url": "https://conradhuang.github.io/cobook-app/achievements/sprites/stamp_bear_paw.webp",
+      "url": "https://cobook-assets.secondbrain.one/achievements/sprites/stamp_bear_paw.webp",
       "sha256": "3c04e6e4a1687ceb3f268acf8316413a5b0e004ce6239af47d7ede4c978dfcf6"
     },
     "stamp_teammates": {
-      "url": "https://conradhuang.github.io/cobook-app/achievements/sprites/stamp_teammates.webp",
+      "url": "https://cobook-assets.secondbrain.one/achievements/sprites/stamp_teammates.webp",
       "sha256": "8165afcb72686bc1ab58d2d81d24b31feaad88d8ad335b713d93474db15be267"
     }
   },
   "plantAssets": {
     "plant_sprout": {
-      "url": "https://conradhuang.github.io/cobook-app/achievements/sprites/plant_sprout.webp",
+      "url": "https://cobook-assets.secondbrain.one/achievements/sprites/plant_sprout.webp",
       "sha256": "0afe9f189fdfd6af8a03c0b0ab2a16f3d532258ff355612a44f564779bc509ea"
     },
     "plant_bear_paw": {
-      "url": "https://conradhuang.github.io/cobook-app/achievements/sprites/plant_bear_paw.webp",
+      "url": "https://cobook-assets.secondbrain.one/achievements/sprites/plant_bear_paw.webp",
       "sha256": "f3792d3604ccd029ab4780df723c850a88e2ec811c1d7dcc2e562808ebe432d0"
     },
     "plant_monstera": {
-      "url": "https://conradhuang.github.io/cobook-app/achievements/sprites/plant_monstera.webp",
+      "url": "https://cobook-assets.secondbrain.one/achievements/sprites/plant_monstera.webp",
       "sha256": "ffdf1c0c4ea8dda63c5301733fd019db1e72b02a36a9dfd5836b9baeafb985b3"
     },
     "plant_kumquat": {
-      "url": "https://conradhuang.github.io/cobook-app/achievements/sprites/plant_kumquat.webp",
+      "url": "https://cobook-assets.secondbrain.one/achievements/sprites/plant_kumquat.webp",
       "sha256": "1b79adddc7e867a7cb0720882c45787738e0508f4eff3f19c177980be0e80d18"
     }
   },
