@@ -1,9 +1,9 @@
 {
-  "versionCode": 121,
-  "versionName": "6.4.5",
-  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.4.5/CoBook-v6.4.5-direct.apk",
-  "sha256": "d64e28be4d9d73d7c8a2705245a4a84edfc61d3aabb3c993d8dfc81e0ff6db92",
-  "apkSizeBytes": 13567564,
-  "releaseDate": "2027-01-01",
-  "releaseNotes": "• 【共享帳本雙人稱號登場】配戴的雙人稱號（例如「一起吃飯最香」）現在會直接顯示在共享帳本首頁的本月收支卡片、左上角帳本列以及統計頁共享成員卡片，直橫屏與三套風格皆完整呈現，點一下還能隨時進入集章本更換\n• 【集章本說明優化】清楚區分「個人徽章（名字旁）」與「雙人稱號（共享帳本卡片）」的顯示位置，配戴更直覺"
+  "versionCode": 122,
+  "versionName": "6.5.0",
+  "apkUrl": "https://github.com/conradhuang/cobook-app/releases/download/v6.5.0/CoBook-v6.5.0-direct.apk",
+  "sha256": "c70c887978dd81e3c0086b4af2d8405f48fc23287d51719c346e01318554377d",
+  "apkSizeBytes": 13627032,
+  "releaseDate": "2027-01-02",
+  "releaseNotes": "• 【記帳支援多張照片（單筆最多 9 張）】記帳時可從相簿一次多選或直接拍照，自動壓縮成輕量清晰畫質存在手機本機，點擊縮圖即可全螢幕左右滑動與雙指縮放瀏覽，明細列表也會標示附圖張數\n• 【共享帳本照片透過 Google 雲端硬碟分享】已連結 Google 帳號時，個人與私密帳本照片會自動增量備份到您的私人雲端硬碟；共享帳本的照片則會透過您的雲端硬碟分享給帳本成員查看與快取\n• 【照片空間超量提醒與一鍵清理】可於「設定 → 備份與匯出入」自訂照片空間提醒門檻（100～500 MB），超量時自動提醒並提供釋放已備份本機快取、清理殘留圖檔或刪除一年前舊照片（保留帳目金額與備註）"
 }
